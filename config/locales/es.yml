@@ -1,0 +1,20 @@
+es:
+  # Aquí traducimos los nombres de tus tablas y columnas
+  activerecord:
+    models:
+      user: "Usuario"
+    attributes:
+      user:
+        first_name: "Nombre"
+        last_name: "Apellido"
+        address: "Dirección"
+        phone: "Teléfono"
+        about_me: "Sobre mí"
+        email: "Correo electrónico"
+  
+  # Esto ayuda a que los botones de 'Submit' se traduzcan solos
+  helpers:
+    submit:
+      create: "Crear %{model}"
+      update: "Actualizar %{model}"
+      submit: "Guardar %{model}"

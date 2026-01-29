@@ -1,0 +1,18 @@
+-# Cambiamos 'form_with' por 'simple_form_for'
+= simple_form_for user do |f|
+  -# Este bloque maneja los errores automáticamente
+  = f.error_notification
+  = f.error_notification message: f.object.errors[:base].to_sentence if f.object.errors[:base].present?
+
+  .form-inputs
+    -# ¡Mira qué limpieza! Rails detecta automáticamente el tipo de campo
+    = f.input :first_name
+    = f.input :last_name
+    = f.input :address
+    = f.input :phone
+    -# Para 'about_me' detectará que es tipo text y pondrá un textarea solo
+    = f.input :about_me
+
+  .form-actions
+    -# Un botón simple y limpio
+    = f.button :submit, "Guardar Usuario", class: "btn-primary"

@@ -1,0 +1,18 @@
+%p{style: "color: green"}= notice
+
+%h1 Cursos
+
+#cursos
+- @cursos.each do |curso|
+    .curso{id: dom_id(curso)}
+    %p
+        %strong Nombre:
+        = curso.nombre
+    %p
+        %strong Descripción:
+        = curso.descripcion
+    
+    %p
+        = link_to "Mostrar este curso", curso
+
+= link_to "Nuevo Curso", new_curso_path

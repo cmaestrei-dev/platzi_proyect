@@ -52,6 +52,17 @@ group :development, :test do
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
+
+  #Optimization
+  gem 'haml'
+
+  gem 'haml-rails'
+
+  #Simple_Form
+  gem 'simple_form'
+
+  #Internationalization
+  gem 'rails-i18n'
 end
 
 group :development do
